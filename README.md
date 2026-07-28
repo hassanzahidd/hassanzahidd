@@ -12,10 +12,3 @@
 </p>
 
 ---
-## 💼 Experience
-
-**Freelance Android Developer** — My Anntac *(March 2026 – May 2026, Remote)*
-Architected a multi-module Jetpack Compose application using Clean Architecture; integrated Google ML Kit for on-device document scanning and built a robust background sync engine with WorkManager.
-
-**Software Engineering Intern** — Shopilam *(July 2024 – August 2024, Faisalabad)*
-Integrated RESTful APIs with third-party services and revamped the UI with React.js, improving component rendering and page load times.
