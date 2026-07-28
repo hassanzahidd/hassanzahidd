@@ -19,12 +19,3 @@ Architected a multi-module Jetpack Compose application using Clean Architecture;
 
 **Software Engineering Intern** — Shopilam *(July 2024 – August 2024, Faisalabad)*
 Integrated RESTful APIs with third-party services and revamped the UI with React.js, improving component rendering and page load times.
-
----
-
-## 📫 Let's Connect
-
-If you're working on something interesting — a mobile product, a complex integration, or a codebase that needs updating, I'd love to hear about it.
-
-→ **[hassanzahidd@proton.me](mailto:hassanzahidd@proton.me)**
-→ **[hassanzahidd.github.io](https://hassanzahidd.github.io)**
