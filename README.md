@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Mobile Engineer · Android (Kotlin & Compose) · Flutter · KMP</b><br/>
-  Building high-fidelity mobile experiences — clean architecture, better UI, scalable code.
+  I craft seamless mobile experience with robust architecture and beautiful UI.
 </p>
 
 <p align="center">
