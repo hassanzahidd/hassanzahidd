@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Hassan Zahid</h1>
 
 <p align="center">
-  <b>Mobile Engineer · Android (Kotlin & Compose) · Flutter · KMP</b><br/>
+  <b>Mobile App Developer · Android (Kotlin & Compose) · Flutter · KMP</b><br/>
   I craft seamless mobile experience with robust architecture and beautiful UI.
 </p>
 
