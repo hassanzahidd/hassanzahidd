@@ -6,9 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://hassanzahidd.github.io" target="_blank">🌐 Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/hassanzahidd1" target="_blank">💼 LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:hassanzahidd@proton.me">📬 Email</a>
+  <a href="https://hassanzahidd.github.io" target="_blank">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/hassanzahidd1" target="_blank">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:hassanzahidd@proton.me">Email</a>
 </p>
-
----
