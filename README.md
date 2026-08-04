@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Hassan Zahid 👋</h1>
+<h1 align="center">Hey, I'm Hassan Zahid</h1>
 
 <p align="center">
   <b>Mobile Engineer · Android (Kotlin & Compose) · Flutter · KMP</b><br/>
